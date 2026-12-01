@@ -14,6 +14,12 @@ A learner who gets a plausible answer still needs to find the original paragraph
 
 **First user:** Student learning one course unit in mixed Tamil and English; secondary user is the instructor who curates the source notes.
 
+## Where to start
+
+- **Team:** [Roadmap and milestone gates](docs/ROADMAP.md)
+- **Coding agents:** [Repository instructions](AGENTS.md)
+- **Current status:** planning only. The roadmap identifies the first build step and what must be confirmed before coding.
+
 ## Start here
 
 1. [Market research](docs/MARKET-RESEARCH.md)
